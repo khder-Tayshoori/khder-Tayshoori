@@ -6,6 +6,7 @@ I am a communications engineer and independent security researcher focused on we
 
 ## Recognition
 
+- **rclone · [GHSA-v5v6-qgjq-r9hx](https://github.com/rclone/rclone/security/advisories/GHSA-v5v6-qgjq-r9hx)** — I found and reported a permissions flaw in the legacy cache that could let other users on a shared Unix system read cached file contents. The rclone team fixed it in **v1.76.1** and credited me as **Reporter**.
 - **Google Bug Hunters — Honorable Mentions (Syria).**
 - **Google VRP report: P1 / S1 (Critical) · public status: Fixed.** Research into payment workflow behavior, reported through Google's vulnerability reporting process.
 
