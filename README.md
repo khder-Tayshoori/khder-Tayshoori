@@ -6,37 +6,33 @@ I am a communications engineer and independent security researcher focused on we
 
 ## Recognition
 
-- **rclone · [GHSA-v5v6-qgjq-r9hx](https://github.com/rclone/rclone/security/advisories/GHSA-v5v6-qgjq-r9hx)** — I found and reported a permissions flaw in the legacy cache that could let other users on a shared Unix system read cached file contents. The rclone team fixed it in **v1.76.1** and credited me as **Reporter**.
+Accepted vulnerability reports and acknowledgements:
+
+- **Umami · [GHSA-qj98-fwjf-6pm7](https://github.com/advisories/GHSA-qj98-fwjf-6pm7)**
+- **Outline · [GHSA-8vx3-q6qw-5mcj](https://github.com/advisories/GHSA-8vx3-q6qw-5mcj)**
+- **Gitea · [GHSA-68cw-8mpg-2752](https://github.com/advisories/GHSA-68cw-8mpg-2752)**
+- **rclone · [GHSA-v5v6-qgjq-r9hx](https://github.com/rclone/rclone/security/advisories/GHSA-v5v6-qgjq-r9hx)** — I found and reported a permissions flaw in the rclone GUI, where a read-only user could perform write actions and access sensitive configuration.
+- **PhpSpreadsheet · [GHSA-rhv6-mpqq-63hv](https://github.com/advisories/GHSA-rhv6-mpqq-63hv)**
+- **Formbricks** — accepted vulnerability report.
+- **Paheko** — accepted vulnerability report (1 of 2).
+- **Paheko** — accepted vulnerability report (2 of 2).
 - **Google Bug Hunters — Honorable Mentions (Syria).**
-- **Google VRP report: P1 / S1 (Critical) · public status: Fixed.** Research into payment workflow behavior, reported through Google's vulnerability reporting process.
+- **Google VRP report: P1 / S1 (Critical) · public status: Fixed.** Research into payment workflow behavior and authorization boundaries.
+- **ishosting** — accepted vulnerability report.
 
-## Research focus
+## Focus
 
-- Authentication, session management, and account recovery
-- Business logic and payment workflows
-- API authorization and access control
-- Reproducible proofs of concept and root-cause analysis
-- Defensive testing and remediation
+| Area | Details |
+|---|---|
+| Web Security | Authentication, authorization, access control, sessions |
+| Business Logic | Workflow abuse, state transitions, payment-related logic |
+| API Testing | REST behavior, object-level authorization, rate limits |
+| Analysis | HTTP traffic, JavaScript review, reproducible evidence |
 
-## Technical toolkit
+## Approach
 
-| Area | Skills and tools |
-| --- | --- |
-| Application security | Burp Suite, browser developer tools, HTTP analysis |
-| Programming | Python, Bash, web technologies |
-| Systems | Linux, Ubuntu, Termux |
-| Networking | TCP/IP, DNS, HTTP/HTTPS, communications engineering |
-| Research platforms | HackerOne, Bugcrowd, Google Bug Hunters |
+I work with authorized targets only, keep testing controlled and non-destructive, and prioritize clear reproduction steps, impact, and remediation guidance.
 
-## Education
+## Contact
 
-**Engineering of Information and Communication Technology**
-Tartous University · 2017–2022
-
-## Languages
-
-Arabic (native) · English (B2) · German (B2)
-
----
-
-Focused on clear evidence, reproducible findings, and fixes that address the root cause.
+- Telegram: [@khedr_Tayshoori](https://t.me/khedr_Tayshoori)
