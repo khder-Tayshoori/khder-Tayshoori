@@ -18,7 +18,7 @@ Accepted vulnerability reports and acknowledgements:
 - **Paheko** — accepted vulnerability report (2 of 2).
 - **Google Bug Hunters — Honorable Mentions (Syria).**
 - **Google VRP report: P1 / S1 (Critical) · public status: Fixed.** Research into payment workflow behavior and authorization boundaries.
-- **ishosting** — accepted vulnerability report.
+- **[ishosting](https://ishosting.com/)** — accepted vulnerability report.
 
 ## Focus
 
