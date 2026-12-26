@@ -8,11 +8,11 @@ I am a communications engineer and independent security researcher focused on we
 
 Accepted vulnerability reports and acknowledgements:
 
-- **Umami · [GHSA-qj98-fwjf-6pm7](https://github.com/advisories/GHSA-qj98-fwjf-6pm7)**
-- **Outline · [GHSA-8vx3-q6qw-5mcj](https://github.com/advisories/GHSA-8vx3-q6qw-5mcj)**
-- **Gitea · [GHSA-68cw-8mpg-2752](https://github.com/advisories/GHSA-68cw-8mpg-2752)**
+- **Umami · [GHSA-qj98-fwjf-6pm7](https://github.com/umami-software/umami/security/advisories/GHSA-qj98-fwjf-6pm7)**
+- **Outline · [GHSA-8vx3-q6qw-5mcj](https://github.com/outline/outline/security/advisories/GHSA-8vx3-q6qw-5mcj)**
+- **Gitea · [GHSA-68cw-8mpg-2752](https://github.com/go-gitea/gitea/security/advisories/GHSA-68cw-8mpg-2752)**
 - **rclone · [GHSA-v5v6-qgjq-r9hx](https://github.com/rclone/rclone/security/advisories/GHSA-v5v6-qgjq-r9hx)** — I found and reported a permissions flaw in the rclone GUI, where a read-only user could perform write actions and access sensitive configuration.
-- **PhpSpreadsheet · [GHSA-rhv6-mpqq-63hv](https://github.com/advisories/GHSA-rhv6-mpqq-63hv)**
+- **PhpSpreadsheet · [GHSA-rhv6-mpqq-63hv](https://github.com/PHPOffice/PhpSpreadsheet/security/advisories/GHSA-rhv6-mpqq-63hv)**
 - **Formbricks** — accepted vulnerability report.
 - **Paheko** — accepted vulnerability report (1 of 2).
 - **Paheko** — accepted vulnerability report (2 of 2).
