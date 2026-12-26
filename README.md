@@ -16,7 +16,7 @@ Accepted vulnerability reports and acknowledgements:
 - **Formbricks** — accepted vulnerability report.
 - **Paheko** — accepted vulnerability report (1 of 2).
 - **Paheko** — accepted vulnerability report (2 of 2).
-- **Google Bug Hunters — Honorable Mentions (Syria).**
+- **[Google Bug Hunters](https://bughunters.google.com/) — Honorable Mentions (Syria).**
 - **Google VRP report: P1 / S1 (Critical) · public status: Fixed.** Research into payment workflow behavior and authorization boundaries.
 - **[ishosting](https://ishosting.com/)** — accepted vulnerability report.
 
